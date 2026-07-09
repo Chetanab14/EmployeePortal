@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Company Employee Portal</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>🏢 Company Employee Portal</h1>
+        <p>Welcome to the Internal Employee Portal</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Employees</a></li>
+            <li><a href="#">Departments</a></li>
+            <li><a href="#">Announcements</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section class="hero">
+        <h2>Welcome Employees</h2>
+        <p>
+            This portal is automatically deployed to an AWS EC2 instance
+            using GitHub Actions CI/CD Pipeline.
+        </p>
+
+        <button onclick="showMessage()">
+            Check Deployment Status
+        </button>
+
+        <p id="status"></p>
+    </section>
+
+    <section class="cards">
+
+        <div class="card">
+            <h3>👨‍💼 Employees</h3>
+            <p>Manage employee information securely.</p>
+        </div>
+
+        <div class="card">
+            <h3>📢 Announcements</h3>
+            <p>Latest company updates and notices.</p>
+        </div>
+
+        <div class="card">
+            <h3>📅 Attendance</h3>
+            <p>Track employee attendance records.</p>
+        </div>
+
+        <div class="card">
+            <h3>💼 Departments</h3>
+            <p>View department information and contacts.</p>
+        </div>
+
+    </section>
+
+    <footer>
+        <p>
+            © 2026 Company Employee Portal |
+            Powered by AWS EC2 + GitHub Actions
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
